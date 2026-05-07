@@ -1,0 +1,1 @@
+This is a place where I made my self study notes just for me as a physics student in general.
